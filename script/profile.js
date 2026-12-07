@@ -23,7 +23,7 @@ async function init() {
 function displayProfile() {
   let count = 0;
 
-  // Retrieve the information associated with each saved answer.
+  // Retrieve the information associated  with each  answer
   for (let question in profileData) {
     let answer = savedAnswers[question];
     let data = profileData[question].choices[answer];
@@ -46,7 +46,7 @@ function displayProfile() {
       "AD TARGET": data.advertising
     };
 
-    // Display each field as a terminal-style label and value.
+    // Display each field
     for (let label in fields) {
       let term = document.createElement("dt");
       let value = document.createElement("dd");
