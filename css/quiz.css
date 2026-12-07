@@ -266,3 +266,52 @@
   position: relative;
   z-index: 1;
 }
+
+
+/* RESPONSIVE QUIZ */
+
+/* Tablet */
+@media screen and (max-width: 1024px) {
+  .quiz-layout {
+    grid-template-columns: minmax(0, 1fr) 180px;
+  }
+
+  .question-section {
+    padding: 25px;
+  }
+
+  .answer-content {
+    font-size: 2rem;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+  .quiz-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .question-section {
+    padding: 20px;
+  }
+
+  .answer-grid {
+    gap: 12px;
+  }
+
+  .answer-content {
+    font-size: 1.5rem;
+    min-height: 140px;
+    padding: 12px;
+  }
+
+  .ads-sidebar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .ads-heading {
+    grid-column: 1 / -1;
+  }
+}
