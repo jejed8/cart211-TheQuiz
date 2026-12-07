@@ -1,0 +1,187 @@
+{
+  "q1": {
+    "category": "Lifestyle preferences",
+    "choices": {
+      "forest": {
+        "answer": "Enchanted Forest",
+        "inference": "Nature and tranquility",
+        "prediction": "Rural living and outdoor recreation",
+        "segment": "Outdoor lifestyle consumer",
+        "advertising": "Camping equipment and sustainable goods",
+        "image": ""
+      },
+      "ocean": {
+        "answer": "Underwater Palace",
+        "inference": "Coastal environments",
+        "prediction": "Waterfront properties and seaside vacations",
+        "segment": "Coastal lifestyle consumer",
+        "advertising": "Beach resorts and coastal real estate",
+        "image": ""
+      },
+      "castle": {
+        "answer": "Floating Castle",
+        "inference": "Luxury and exclusivity",
+        "prediction": "Premium housing and experiences",
+        "segment": "Prestige-oriented consumer",
+        "advertising": "Designer goods and luxury hotels",
+        "image": ""
+      },
+      "cottage": {
+        "answer": "Cozy Cottage",
+        "inference": "Comfort and familiarity",
+        "prediction": "Interior decoration and home improvement",
+        "segment": "Home-oriented consumer",
+        "advertising": "Furniture and home accessories",
+        "image": ""
+      }
+    }
+  },
+  "q2": {
+    "category": "Aspirations and motivations",
+    "choices": {
+      "flying": {
+        "answer": "Flying",
+        "inference": "Freedom and exploration",
+        "prediction": "Travel and new experiences",
+        "segment": "Exploration-oriented consumer",
+        "advertising": "Flights and travel packages",
+        "image": ""
+      },
+      "invisibility": {
+        "answer": "Invisibility",
+        "inference": "Privacy and autonomy",
+        "prediction": "Digital privacy and personal security",
+        "segment": "Privacy-oriented consumer",
+        "advertising": "VPNs and privacy software",
+        "image": ""
+      },
+      "mind-reading": {
+        "answer": "Reading minds",
+        "inference": "Social understanding",
+        "prediction": "Communication and relationships",
+        "segment": "Connection-oriented consumer",
+        "advertising": "Communication courses and social apps",
+        "image": ""
+      },
+      "time-control": {
+        "answer": "Controlling time",
+        "inference": "Efficiency and control",
+        "prediction": "Time management and self-improvement",
+        "segment": "Productivity-oriented consumer",
+        "advertising": "Planners and productivity apps",
+        "image": ""
+      }
+    }
+  },
+  "q3": {
+    "category": "Decision-making behavior",
+    "choices": {
+      "help": {
+        "answer": "Rush in to help",
+        "inference": "Action-oriented decisions",
+        "prediction": "Quick purchasing decisions",
+        "segment": "Spontaneous buyer",
+        "advertising": "Limited-time offers",
+        "image": ""
+      },
+      "plan": {
+        "answer": "Come up with a plan",
+        "inference": "Analytical decisions",
+        "prediction": "Research before purchasing",
+        "segment": "Research-oriented buyer",
+        "advertising": "Product comparisons",
+        "image": ""
+      },
+      "advice": {
+        "answer": "Ask others for advice",
+        "inference": "Socially informed decisions",
+        "prediction": "Reliance on recommendations",
+        "segment": "Socially influenced buyer",
+        "advertising": "Reviews and testimonials",
+        "image": ""
+      },
+      "support": {
+        "answer": "Offer comfort and support",
+        "inference": "Emotionally motivated decisions",
+        "prediction": "Preference for meaningful purchases",
+        "segment": "Values-oriented buyer",
+        "advertising": "Brand storytelling",
+        "image": ""
+      }
+    }
+  },
+  "q4": {
+    "category": "Emotional tendencies",
+    "choices": {
+      "loneliness": {
+        "answer": "Being alone forever",
+        "inference": "Concern about isolation",
+        "prediction": "Companionship and belonging",
+        "segment": "Connection-seeking consumer",
+        "advertising": "Social communities",
+        "image": ""
+      },
+      "loss-of-power": {
+        "answer": "Losing your magical powers",
+        "inference": "Concern about loss of autonomy",
+        "prediction": "Competence and independence",
+        "segment": "Autonomy-oriented consumer",
+        "advertising": "Educational courses",
+        "image": ""
+      },
+      "being-forgotten": {
+        "answer": "Being forgotten",
+        "inference": "Concern about recognition",
+        "prediction": "Visibility and self-expression",
+        "segment": "Recognition-oriented consumer",
+        "advertising": "Personal branding tools",
+        "image": ""
+      },
+      "unknown": {
+        "answer": "Facing the unknown",
+        "inference": "Concern about uncertainty",
+        "prediction": "Stability and reassurance",
+        "segment": "Stability-oriented consumer",
+        "advertising": "Planning and security products",
+        "image": ""
+      }
+    }
+  },
+  "q5": {
+    "category": "Financial behavior",
+    "choices": {
+      "treat-yourself": {
+        "answer": "Treat yourself to something special",
+        "inference": "Personal gratification",
+        "prediction": "Premium personal purchases",
+        "segment": "Luxury-oriented consumer",
+        "advertising": "Fashion and premium goods",
+        "image": ""
+      },
+      "adventure": {
+        "answer": "Go on an unforgettable adventure",
+        "inference": "Experiences over possessions",
+        "prediction": "Travel and activities",
+        "segment": "Experience-oriented consumer",
+        "advertising": "Events and travel",
+        "image": ""
+      },
+      "share": {
+        "answer": "Share it with your loved ones",
+        "inference": "Socially motivated spending",
+        "prediction": "Gifts and shared experiences",
+        "segment": "Relationship-oriented consumer",
+        "advertising": "Gifts and group activities",
+        "image": ""
+      },
+      "save": {
+        "answer": "Save it for the future",
+        "inference": "Financial caution",
+        "prediction": "Saving and budgeting",
+        "segment": "Security-oriented consumer",
+        "advertising": "Budgeting tools and savings products",
+        "image": ""
+      }
+    }
+  }
+}
