@@ -21,6 +21,7 @@ async function init() {
 
   if (quizForm) {
     restoreAnswer();
+    displayAdvertisements();
 
     quizForm.addEventListener("submit", saveAnswer);
   }
@@ -99,5 +100,47 @@ function getAnswerData(question) {
     return null;
   }
 
-  return profileData[question].choices[answer];
+  return profileData[question]?.choices[answer] || null;
+}
+
+// DISPLAY ADS BASED ON PREVIOUS ANSWERS
+
+function displayAdvertisements() {
+  const sidebar = document.querySelector(".ads-sidebar");
+  const question = quizForm.querySelector('input[type="radio"]').name;
+  const questionNumber = Number(question.slice(1));
+  const genericAds = sidebar.querySelectorAll(".ad-card");
+
+  // Only use answers from questions before the current page.
+  for (let i = 1; i < questionNumber; i++) {
+    const data = getAnswerData("q" + i);
+    if (!data) continue;
+
+    // Replace the first two generic ads, then add more underneath.
+    const ad = document.createElement("article");
+    ad.className = "ad-card personalized-ad";
+
+    const tagline = document.createElement("p");
+    tagline.className = "ad-tagline";
+    tagline.textContent = data.tagline || data.advertising;
+    ad.appendChild(tagline);
+
+    if (data.image) {
+      const image = document.createElement("img");
+      image.src = data.image;
+      image.alt = "";
+      ad.prepend(image);
+      ad.classList.add("ad-with-image");
+      image.addEventListener("error", () => {
+        image.remove();
+        ad.classList.remove("ad-with-image");
+      });
+    }
+
+    if (i <= 2 && genericAds[i - 1]) {
+      genericAds[i - 1].replaceWith(ad);
+    } else {
+      sidebar.appendChild(ad);
+    }
+  }
 }

@@ -8,7 +8,8 @@
         "prediction": "Rural living and outdoor recreation",
         "segment": "Outdoor lifestyle consumer",
         "advertising": "Camping equipment and sustainable goods",
-        "image": ""
+        "image": "assets/advertisment/enchanted-forest.jpg",
+        "tagline": "Enjoy an outdoor retreat!"
       },
       "ocean": {
         "answer": "Underwater Palace",
@@ -16,7 +17,8 @@
         "prediction": "Waterfront properties and seaside vacations",
         "segment": "Coastal lifestyle consumer",
         "advertising": "Beach resorts and coastal real estate",
-        "image": ""
+        "image": "assets/advertisment/underwater-palace.jpg",
+        "tagline": "Rent a beach house this summer"
       },
       "castle": {
         "answer": "Floating Castle",
@@ -24,7 +26,8 @@
         "prediction": "Premium housing and experiences",
         "segment": "Prestige-oriented consumer",
         "advertising": "Designer goods and luxury hotels",
-        "image": ""
+        "image": "assets/advertisment/floating-castle.jpg",
+        "tagline": "Your dream house is a few blocks away!"
       },
       "cottage": {
         "answer": "Cozy Cottage",
@@ -32,7 +35,8 @@
         "prediction": "Interior decoration and home improvement",
         "segment": "Home-oriented consumer",
         "advertising": "Furniture and home accessories",
-        "image": ""
+        "image": "assets/advertisment/cozy-cottage.jpg",
+        "tagline": "Tired of the city?"
       }
     }
   },
@@ -45,7 +49,8 @@
         "prediction": "Travel and new experiences",
         "segment": "Exploration-oriented consumer",
         "advertising": "Flights and travel packages",
-        "image": ""
+        "image": "assets/advertisment/flying.jpg",
+        "tagline": "Fly with GoAir, your wallet will thank you!"
       },
       "invisibility": {
         "answer": "Invisibility",
@@ -53,7 +58,8 @@
         "prediction": "Digital privacy and personal security",
         "segment": "Privacy-oriented consumer",
         "advertising": "VPNs and privacy software",
-        "image": ""
+        "image": "assets/advertisment/invisibility.jpg",
+        "tagline": "Top 10 FREE VPN's"
       },
       "mind-reading": {
         "answer": "Reading minds",
@@ -61,7 +67,8 @@
         "prediction": "Communication and relationships",
         "segment": "Connection-oriented consumer",
         "advertising": "Communication courses and social apps",
-        "image": ""
+        "image": "assets/advertisment/reading-minds.jpg",
+        "tagline": "Try GoTalk, Expend your network"
       },
       "time-control": {
         "answer": "Controlling time",
@@ -69,7 +76,8 @@
         "prediction": "Time management and self-improvement",
         "segment": "Productivity-oriented consumer",
         "advertising": "Planners and productivity apps",
-        "image": ""
+        "image": "assets/advertisment/time-control.jpg",
+        "tagline": "Best time management tips"
       }
     }
   },
@@ -82,7 +90,8 @@
         "prediction": "Quick purchasing decisions",
         "segment": "Spontaneous buyer",
         "advertising": "Limited-time offers",
-        "image": ""
+        "image": "",
+        "tagline": "Donate to GoWiki"
       },
       "plan": {
         "answer": "Come up with a plan",
@@ -90,7 +99,8 @@
         "prediction": "Research before purchasing",
         "segment": "Research-oriented buyer",
         "advertising": "Product comparisons",
-        "image": ""
+        "image": "",
+        "tagline": "Best calendars and planners for school!"
       },
       "advice": {
         "answer": "Ask others for advice",
@@ -98,7 +108,8 @@
         "prediction": "Reliance on recommendations",
         "segment": "Socially influenced buyer",
         "advertising": "Reviews and testimonials",
-        "image": ""
+        "image": "",
+        "tagline": "Ask the world! Try GoQuest"
       },
       "support": {
         "answer": "Offer comfort and support",
@@ -106,7 +117,8 @@
         "prediction": "Preference for meaningful purchases",
         "segment": "Values-oriented buyer",
         "advertising": "Brand storytelling",
-        "image": ""
+        "image": "",
+        "tagline": "Donate to people in need!"
       }
     }
   },
@@ -119,7 +131,8 @@
         "prediction": "Companionship and belonging",
         "segment": "Connection-seeking consumer",
         "advertising": "Social communities",
-        "image": ""
+        "image": "",
+        "tagline": "Meet your soulmate! GoDating."
       },
       "loss-of-power": {
         "answer": "Losing your magical powers",
@@ -127,7 +140,8 @@
         "prediction": "Competence and independence",
         "segment": "Autonomy-oriented consumer",
         "advertising": "Educational courses",
-        "image": ""
+        "image": "",
+        "tagline": "Try GoInsurrance Before It's too late!"
       },
       "being-forgotten": {
         "answer": "Being forgotten",
@@ -135,7 +149,8 @@
         "prediction": "Visibility and self-expression",
         "segment": "Recognition-oriented consumer",
         "advertising": "Personal branding tools",
-        "image": ""
+        "image": "",
+        "tagline": "Start thinking of your future, look for retirement homes near you!"
       },
       "unknown": {
         "answer": "Facing the unknown",
@@ -143,7 +158,8 @@
         "prediction": "Stability and reassurance",
         "segment": "Stability-oriented consumer",
         "advertising": "Planning and security products",
-        "image": ""
+        "image": "",
+        "tagline": "Win a free trip to space!"
       }
     }
   },
@@ -156,7 +172,8 @@
         "prediction": "Premium personal purchases",
         "segment": "Luxury-oriented consumer",
         "advertising": "Fashion and premium goods",
-        "image": ""
+        "image": "assets/advertisment/treat-yourself.jpg",
+        "tagline": "Diamonds are everyone's best friend!"
       },
       "adventure": {
         "answer": "Go on an unforgettable adventure",
@@ -164,7 +181,8 @@
         "prediction": "Travel and activities",
         "segment": "Experience-oriented consumer",
         "advertising": "Events and travel",
-        "image": ""
+        "image": "assets/advertisment/adventure.jpg",
+        "tagline": "Are you will equiped?"
       },
       "share": {
         "answer": "Share it with your loved ones",
@@ -172,7 +190,8 @@
         "prediction": "Gifts and shared experiences",
         "segment": "Relationship-oriented consumer",
         "advertising": "Gifts and group activities",
-        "image": ""
+        "image": "assets/advertisment/share.jpg",
+        "tagline": "Buy the best gifts a GOMART"
       },
       "save": {
         "answer": "Save it for the future",
@@ -180,7 +199,8 @@
         "prediction": "Saving and budgeting",
         "segment": "Security-oriented consumer",
         "advertising": "Budgeting tools and savings products",
-        "image": ""
+        "image": "assets/advertisment/save.jpg",
+        "tagline": "Your finances are important."
       }
     }
   }

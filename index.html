@@ -11,6 +11,7 @@
     <title>Quizzy! | What Magical Creature Are You?</title>
 
     <link rel="stylesheet" href="css/style.css" />
+    <script src="script/cookies.js" defer></script>
   </head>
   <body>
     <!-- HEADER -->
@@ -83,8 +84,8 @@
           <!-- HERO -->
           <div class="hero-image">
             <img
-              src=""
-              alt="Illustration of magical creatures"
+              src="assets/images/quiz-hero-banner.png"
+                alt="Illustration of magical creatures"
             />
 
             <a href="question-1.html" class="start-button"> Start quiz → </a>
@@ -100,8 +101,8 @@
           <div class="quiz-grid">
             <article class="quiz-card pink">
               <img
-                src=""
-                alt="Placeholder Image"
+                src="assets/images/spirit-animal.png"
+                alt="Spirit animal quiz"
               />
 
               <div class="card-content">
@@ -112,8 +113,8 @@
 
             <article class="quiz-card green">
               <img
-                src=""
-                alt="Placeholder Image"
+                src="assets/images/ideal-home.png"
+                alt="Ideal home quiz"
               />
 
               <div class="card-content">
@@ -124,8 +125,8 @@
 
             <article class="quiz-card yellow">
               <img
-                src=""
-                alt="Placeholder Image"
+                src="assets/images/main-character.png"
+                alt="Main character quiz"
               />
 
               <div class="card-content">
@@ -147,5 +148,15 @@
         <a href="terms.html#privacy">Privacy</a>
       </nav>
     </footer>
+    <!-- COOKIE NOTICE -->
+    <aside class="cookie-popup" id="cookie-popup" aria-labelledby="cookie-title" hidden>
+      <h2 id="cookie-title">We use cookies</h2>
+      <p>We use information from your activity to personalize your experience and advertisements.</p>
+      <a href="terms.html">Terms of use &amp; privacy policy</a>
+      <div class="cookie-actions">
+        <button type="button" id="decline-cookies">Decline</button>
+        <button type="button" id="accept-cookies">Accept all</button>
+      </div>
+    </aside>
   </body>
 </html>
