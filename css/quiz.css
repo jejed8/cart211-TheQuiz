@@ -94,10 +94,11 @@
   min-height: 170px;
   padding: 20px;
   text-align: center;
-  background: var(--cream);
+  background: var(--plum);
   border: 3px solid var(--plum);
   border-radius: 18px;
   font-family: "Fredoka", sans-serif;
+  color: var(--cream);
   font-size: 2.5rem;
   font-weight: 700;
   line-height: 1.2;

@@ -1,152 +1,73 @@
 "use strict";
 
-// GLOBAL VARIABLES
-
 let profileData = {};
 let savedAnswers = JSON.parse(sessionStorage.getItem("quizAnswers") || "{}");
 
-// HTML ELEMENTS
-
-const collectedData = document.querySelector("#collected-data");
-const inferredData = document.querySelector("#inferred-data");
-const consumerSegments = document.querySelector("#consumer-segments");
-const predictions = document.querySelector("#predictions");
-const advertisingOpportunities = document.querySelector(
-  "#advertising-opportunities",
-);
-
+const analysis = document.querySelector("#analysis");
 const responseCount = document.querySelector("#response-count");
-
-const segmentCount = document.querySelector("#segment-count");
-
-// INITIALIZATION
+const status = document.querySelector("#status");
+const completion = document.querySelector("#completion");
 
 async function init() {
-  await loadProfileData();
-  displayProfile();
+  try {
+    const response = await fetch("data/profile-data.json");
+    if (!response.ok) throw new Error("Could not load profile data");
+    profileData = await response.json();
+    displayProfile();
+  } catch (error) {
+    status.textContent = "[ ERROR: PROFILE DATA UNAVAILABLE ]";
+    console.error(error);
+  }
 }
-
-init();
-
-// LOAD JSON DATA
-
-async function loadProfileData() {
-  const response = await fetch("data/profile-data.json");
-  profileData = await response.json();
-}
-
-// GENERATE CONSUMER PROFILE
 
 function displayProfile() {
   let count = 0;
 
-  // Loop through each question in the JSON file
-
+  // Retrieve the information associated with each saved answer.
   for (let question in profileData) {
-    // Retrieve the selected answer
-
     let answer = savedAnswers[question];
-
-    // Skip unanswered questions
-    if (!answer) {
-      continue;
-    }
-
-    // Retrieve the associated information
-
-    let category = profileData[question].category;
     let data = profileData[question].choices[answer];
 
-    // Skip invalid answers
-
-    if (!data) {
-      continue;
-    }
-
+    if (!data) continue;
     count++;
 
-    // 01 - COLLECTED DATA
+    let record = document.createElement("section");
+    record.className = "record";
+    let heading = document.createElement("h2");
+    heading.textContent = `${question.toUpperCase()} / ${profileData[question].category}`;
+    record.appendChild(heading);
 
-    collectedData.innerHTML += `
-      <div class="data-entry">
+    let details = document.createElement("dl");
+    let fields = {
+      "INPUT": data.answer,
+      "INFERENCE": data.inference,
+      "PREDICTION": data.prediction,
+      "SEGMENT": data.segment,
+      "AD TARGET": data.advertising
+    };
 
-        <span>Q0${count} — ${category}</span>
+    // Display each field as a terminal-style label and value.
+    for (let label in fields) {
+      let term = document.createElement("dt");
+      let value = document.createElement("dd");
+      term.textContent = label + ":";
+      value.textContent = fields[label];
+      details.append(term, value);
+    }
 
-        <p>${data.answer}</p>
-
-      </div>
-    `;
-
-    // 02 - INFERRED CHARACTERISTICS
-
-    inferredData.innerHTML += `
-      <div class="data-entry">
-
-        <span>${category}</span>
-
-        <p>${data.inference}</p>
-
-      </div>
-    `;
-
-    // 03 - CONSUMER SEGMENTATION
-
-    consumerSegments.innerHTML += `
-      <span class="segment">
-
-        ${data.segment}
-
-      </span>
-    `;
-
-    // 04 - PREDICTIVE BEHAVIORAL ANALYSIS
-
-    predictions.innerHTML += `
-      <tr>
-
-        <td>${category}</td>
-
-        <td>${data.prediction}</td>
-
-      </tr>
-    `;
-
-    // 05 - COMMERCIAL TARGETING OPPORTUNITIES
-
-    advertisingOpportunities.innerHTML += `
-      <div class="advertising-card">
-
-        <span class="target-label">
-          TARGET_0${count}
-        </span>
-
-        <h4>${data.advertising}</h4>
-
-        <p>${data.segment}</p>
-
-      </div>
-    `;
+    record.appendChild(details);
+    analysis.appendChild(record);
   }
 
-  // UPDATE STATISTICS
-
-  responseCount.textContent = `0${count}`;
-  segmentCount.textContent = `0${count}`;
-
-  // HANDLE EMPTY SESSION
+  responseCount.textContent = `> ${count} quiz responses retrieved.`;
 
   if (count === 0) {
-    collectedData.textContent = "No session data available.";
-    inferredData.textContent = "Insufficient data.";
-    consumerSegments.textContent = "No segments identified.";
-
-    predictions.innerHTML = `
-      <tr>
-        <td colspan="2">Insufficient data.</td>
-      </tr>
-    `;
-
-    advertisingOpportunities.textContent =
-      "No targeting opportunities identified.";
+    status.textContent = "[ NO SESSION DATA ]";
+    return;
   }
+
+  status.textContent = "[ DATA ACQUISITION COMPLETE ]";
+  completion.textContent = "> Consumer model generated. Session terminated.";
 }
+
+init();
